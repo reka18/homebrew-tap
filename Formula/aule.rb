@@ -2,28 +2,28 @@
 class Aule < Formula
   desc "Keeps ephemeral self-hosted GitHub Actions runners ready on your machines"
   homepage "https://github.com/reka18/aule"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/reka18/aule/releases/download/v#{version}/aule-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "fa762bcc057e44c8fc0cdf4a90da1e3442a825e188eeca73e3fb259f2e0bd2df"
+      sha256 "7569d0a3e1a3f590562db93d0a2a06791cb022ffa5a4cb182aaa5088cf6b4c0b"
     end
     on_intel do
       url "https://github.com/reka18/aule/releases/download/v#{version}/aule-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "58779e3af163afc4a703a31ddea9d1a30a606d0c58c2a52b36f04d5f8689a02b"
+      sha256 "814794f5ad5f2bfd348a58b5cf378f7893706c894ea3ec19833bc91b501e2ad0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/reka18/aule/releases/download/v#{version}/aule-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e55722f58a50eb7d04809fcea7df83d4d30355e2bd33f648f82830ed5cede590"
+      sha256 "039aeebc2f1f0f0ff471b11a7e1ca06a5e24ff82aa230c6fcf281e7d5957c869"
     end
     on_intel do
       url "https://github.com/reka18/aule/releases/download/v#{version}/aule-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "330550f2b14812396ce2c1b533b655285c6df983c47287f27aadd396017d77c7"
+      sha256 "829a9aaf368f6779eb36c8a633c49815ae562487584050049aaefb1b758b52e5"
     end
   end
 
