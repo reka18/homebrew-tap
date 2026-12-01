@@ -2,28 +2,28 @@
 class Tailbus < Formula
   desc "Direct messages between AI agents on a tailnet, queued until they're read"
   homepage "https://github.com/reka18/tailbus"
-  version "0.2.4"
+  version "0.2.5"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/reka18/tailbus/releases/download/v#{version}/tailbus-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "62e90ebf26fac36bf963304614ed5676bec46316f52633e6b57bd10c181601e1"
+      sha256 "148e55d9551c02ac5545d035eca2a441ede04cff7474dedb85799c4aeeab7dfb"
     end
     on_intel do
       url "https://github.com/reka18/tailbus/releases/download/v#{version}/tailbus-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "bb3e5c8475926641038c54ee446b8ad40ad08661c157587f81e1ed2511a9ec79"
+      sha256 "3c437ca9d1e555b9973bbd7c58b352eed6ce273c7b5caf119890fb4a80b3cd65"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/reka18/tailbus/releases/download/v#{version}/tailbus-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "df84ce812eb0f574e277f7ade7ffac13dec02938787c9a61fcd704737eb1988e"
+      sha256 "4f6fe632386e2d639b3980f65ecf100fe52db1b3edb901eccd54cb91d3c8fd72"
     end
     on_intel do
       url "https://github.com/reka18/tailbus/releases/download/v#{version}/tailbus-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b7032284c2c6e632307dec23e014060e0aa317ebcf6b24c7d199ca59c49c82dc"
+      sha256 "90731055bd37dfbda761465c886fb48bf70a6c29b6312ed35994dcc0057dabb5"
     end
   end
 
