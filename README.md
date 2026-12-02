@@ -11,6 +11,7 @@ brew install reka18/tap/<formula>
 
 | Formula | What it is | Install |
 |---|---|---|
+| [aule](https://github.com/reka18/aule) | Keeps self-hosted GitHub Actions runners ready on machines you own | `brew install reka18/tap/aule` |
 | [codesmith](https://github.com/reka18/codesmith) | Terminal coding agent, fully local and careful with your machine | `brew install reka18/tap/codesmith` |
 | [tailbus](https://github.com/reka18/tailbus) | Direct messages between AI agents on a tailnet, queued until they're read | `brew install reka18/tap/tailbus` |
 | [tailhop](https://github.com/reka18/tailhop) | Pick a machine on your tailnets and ssh into it, with preflight checks | `brew install reka18/tap/tailhop` |
@@ -21,6 +22,9 @@ doesn't affect the others. Upgrade with `brew upgrade <formula>`, or
 
 After installing:
 
+- **aule:** run `sudo "$(brew --prefix)/opt/aule/bin/aule" init` to set up
+  the machine, add a pool and start it. After each upgrade, run
+  `sudo "$(brew --prefix)/opt/aule/bin/aule" init --repair`.
 - **tailbus:** run `tailbus setup all` to start its background service and
   install the Claude Code plugin. After each upgrade, run
   `tailbus service install`.
