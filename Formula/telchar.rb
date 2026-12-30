@@ -2,28 +2,28 @@
 class Telchar < Formula
   desc "Terminal coding agent, fully local and careful with your machine"
   homepage "https://github.com/reka18/telchar-code"
-  version "1.2.2"
+  version "1.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/reka18/telchar-code/releases/download/v#{version}/telchar-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "cb4c0c2e09a69605344b72018685ebd96803d30405d19cc44861fe9974964b1b"
+      sha256 "ad09f4cada61de63f7239e3e54f90c113d828588682a72d89ef2cbd982fc79b2"
     end
     on_intel do
       url "https://github.com/reka18/telchar-code/releases/download/v#{version}/telchar-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "7557a3a44f8ae10022dc1430ca5cf6a77be8d9ce03b381a892f8415ca90ab6c0"
+      sha256 "54d40eeea0c9a92c93a93fd35a60f98eb44c8779075eca609350d9acf1d59cf5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/reka18/telchar-code/releases/download/v#{version}/telchar-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1ab77496a1b3f1a30353b08075357e6eb6d4d3b0f43781b155b02141c5335bf0"
+      sha256 "ae54691a82201b884ae4860dfe6a8997cfc6a24048b8f7b6e610e327f2f9f019"
     end
     on_intel do
       url "https://github.com/reka18/telchar-code/releases/download/v#{version}/telchar-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5de5a5f4e2d68b5a6be1e5febfa65b70ea8bf9158acd802174396cbe8e3db7bc"
+      sha256 "e4132e0c5597333593f5978c8ee02a8364fc3d08107fa2d1860652c5823799fa"
     end
   end
 
